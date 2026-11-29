@@ -36,6 +36,8 @@ errors_5xx_missing: null
 wrong_unit_alarm_minutes: 5
 ```
 
+`errors_5xx_*` 두 줄은 지표 점이 하나도 오지 않는 경우를 흉내 낸 연습입니다. AWS 문서의 실제 `Invocation5XXErrors`는 5xx 응답이면 1, 그 밖에는 0을 보냅니다(2026-11-29 확인). `scenario.json`의 빈 값을 정상 운영의 모습으로 읽지 마세요.
+
 ## 검증하는 값 (테스트가 확인)
 
 - ModelLatency 31,500,000 마이크로초 = 31.5초, 29,000 밀리초 = 29초

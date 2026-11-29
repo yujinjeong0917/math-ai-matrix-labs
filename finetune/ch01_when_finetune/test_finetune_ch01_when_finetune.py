@@ -100,9 +100,10 @@ def test_retrieval_hits_and_misses():
 
 
 def test_tie_is_a_miss():
-    # Q02는 D1, D3, D7이 1점씩 같아 문서 순서로 고르지 않는다
+    # Q02는 D1, D3, D7, D8이 1점씩 같아 문서 순서로 고르지 않는다
     q = next(it for it in ITEMS if it["id"] == "Q02")
-    assert [s for s, _ in RT.rank(q["text"], V1["docs"])[:3]] == [1, 1, 1]
+    ranked = RT.rank(q["text"], V1["docs"])
+    assert [d for s, d in ranked if s == ranked[0][0]] == ["D1", "D3", "D7", "D8"] and ranked[0][0] == 1
     assert RT.top1(q["text"], V1["docs"]) is None
 
 

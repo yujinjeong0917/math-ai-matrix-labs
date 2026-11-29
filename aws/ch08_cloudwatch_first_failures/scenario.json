@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-11-14",
-  "note": "가상 시나리오. 1분마다 한 값. 0대로 줄어 있던 비동기 엔드포인트에 요청이 몰린 10분.",
+  "note": "가상 시나리오. 1분마다 한 값. 0대로 줄어 있던 비동기 엔드포인트에 요청이 몰린 10분. Invocation5XXErrors의 null 10개는 점이 하나도 오지 않는 지표를 흉내 낸 연습용 가정이다. AWS 문서의 실제 지표는 5xx 응답이면 1, 그 밖에는 0을 보낸다(2026-11-29 확인).",
   "period_seconds": 60,
   "allowed_wait_seconds": 120,
   "gateway_integration_timeout_seconds": 29,

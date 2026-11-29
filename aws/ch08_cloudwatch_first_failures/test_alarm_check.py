@@ -54,7 +54,8 @@ class AlarmCheckTest(unittest.TestCase):
         self.assertEqual(a.first_index(a.replay(s, 0.5)), 1)
         self.assertEqual(a.first_index(a.replay(s, 0.5, evaluation_periods=2, datapoints_to_alarm=2)), 2)
 
-    # 오류가 없어 점이 안 찍히는 지표: notBreaching은 계속 OK, missing은 계속 INSUFFICIENT_DATA
+    # 점이 하나도 오지 않는다고 가정한 값열: notBreaching은 계속 OK, missing은 계속 INSUFFICIENT_DATA
+    # (실제 Invocation5XXErrors는 5xx면 1, 그 밖에는 0을 보낸다. 여기의 null은 연습용 가정)
     def test_quiet_errors_look_different_by_mode(self):
         with open("scenario.json", encoding="utf-8") as f:
             st = a.run(json.load(f))["states"]

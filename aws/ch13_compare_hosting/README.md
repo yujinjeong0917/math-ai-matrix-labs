@@ -35,7 +35,7 @@ python3 -m unittest -q
 
 - 몰리는 구간 분당 요청 0.033건
 - Cloud Run `CANDIDATE`, Vercel `BLOCKED`(메모리 4GB < 8GB), 나머지 6곳은 `CANDIDATE_WITH_UNKNOWNS`
-- 허용 대기를 300초에서 60초로 줄이면 Cloud Run·Render·Fly.io가 `BLOCKED`
+- 허용 대기를 300초에서 60초로 줄이면 Cloudflare를 뺀 7곳이 `BLOCKED`(Vercel은 메모리, Cloud Run·Render·Fly.io는 시작 지연 + 90초, Azure ML·Netlify·Hugging Face는 시작 지연을 몰라도 불러오기 90초만으로 초과). 전체 모델 업로드가 확인되지 않은 Cloudflare는 `CANDIDATE_WITH_UNKNOWNS`
 - `free_only`를 켜면 Hugging Face Spaces가 `BLOCKED`
 - Cloud Run `CANDIDATE`에는 주의 줄이 붙음: GPU 기본 할당량 0, 메모리 문서 32GiB와 80GiB 불일치(둘 다 8GB보다 큼)
 - 모델 파일 4.683GB(파인튜닝 트랙 10장의 7B 양자화 파일)는 4.361GiB라 한 번에 업로드 가능

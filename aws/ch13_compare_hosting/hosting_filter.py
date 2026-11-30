@@ -115,7 +115,12 @@ def run_checks(profile: dict[str, Any], fields: dict[str, Any]) -> list[tuple[st
 
     # 4. 시작 지연 + 모델 불러오기
     cold = _val(fields, "cold_start_seconds")
-    if cold is None:
+    # 시작 지연은 0 이상이므로, 내 모델 전체를 올리는 후보는 불러오기 시간만으로 허용 대기를 넘으면 지연을 몰라도 탈락이다.
+    # 제공 모델을 부르거나 LoRA 어댑터만 문서에 있는 후보에는 이 불러오기 시간이 적용되는지 알 수 없어 UNKNOWN으로 둔다.
+    load_applies = profile["own_full_weights"] and weights not in ("lora_only_documented", "managed_catalog")
+    if cold is None and load_applies and profile["model_load_seconds"] > profile["acceptable_wait_seconds"]:
+        out.append(("startup", BLOCK, f"시작 지연은 확인하지 못했지만 모델 불러오기 {profile['model_load_seconds']}초만으로 허용 대기 {profile['acceptable_wait_seconds']}초를 넘음"))
+    elif cold is None:
         out.append(("startup", UNKNOWN, "시작 지연을 확인하지 못함"))
     else:
         # 문서의 시작 지연에는 모델 파일 불러오는 시간이 들어 있지 않아 따로 더한다. 허용 대기와 비교(건당 처리 시간과는 별개)

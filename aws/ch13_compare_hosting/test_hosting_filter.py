@@ -95,6 +95,10 @@ class HostingFilterTest(unittest.TestCase):
         self.assertEqual(check(r, "render", "startup")["state"], "BLOCK")
         self.assertEqual(check(r, "cloud_run", "startup")["state"], "BLOCK")
         self.assertEqual(status(r, "cloud_run"), "BLOCKED")
+        # 시작 지연을 모르는 후보도 불러오기 90초만으로 60초를 넘는다. 전체 모델 업로드가 확인되지 않은 Cloudflare만 남는다
+        for cid in ("azure_ml", "netlify", "hf_spaces"):
+            self.assertEqual(check(r, cid, "startup")["state"], "BLOCK")
+        self.assertEqual([c for c in r["candidates"] if status(r, c) != "BLOCKED"], ["cloudflare_workers_ai"])
 
 
     # 600초 작업: 백그라운드 실행이 있는 후보(Netlify)는 비동기가 허용될 때만 통과, 일반 요청 제한만 있는 Azure ML은 BLOCK

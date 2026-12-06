@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [에이전트 만들기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/agent-build) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [문의를 잘못 분류하면 어디까지 번지나요](https://math-ai-matrix-pi.vercel.app/tracks/agent-build/01-ticket-routing.html)
+> 웹 챕터: [문의를 잘못 분류하면 어디까지 번지나요](https://math.weavailai.com/tracks/agent-build/01-ticket-routing.html)
 
 ```bash
 cd agent-build/ch01_ticket_routing

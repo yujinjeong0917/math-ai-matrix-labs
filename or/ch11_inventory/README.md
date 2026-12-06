@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [재고는 얼마나 쌓아 둬야 품절도 폐기도 줄일 수 있을까요?](https://math-ai-matrix-pi.vercel.app/tracks/or/11-inventory-eoq-newsvendor.html)
+> 웹 챕터: [재고는 얼마나 쌓아 둬야 품절도 폐기도 줄일 수 있을까요?](https://math.weavailai.com/tracks/or/11-inventory-eoq-newsvendor.html)
 
 ```bash
 cd or/ch11_inventory

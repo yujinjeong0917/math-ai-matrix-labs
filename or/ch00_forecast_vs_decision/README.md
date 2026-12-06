@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [예측값을 받았는데 무엇을 더 결정해야 하나요?](https://math-ai-matrix-pi.vercel.app/tracks/or/00-forecast-vs-decision.html)
+> 웹 챕터: [예측값을 받았는데 무엇을 더 결정해야 하나요?](https://math.weavailai.com/tracks/or/00-forecast-vs-decision.html)
 
 ```bash
 cd or/ch00_forecast_vs_decision

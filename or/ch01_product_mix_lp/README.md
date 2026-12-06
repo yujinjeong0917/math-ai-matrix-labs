@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [두 상품을 몇 개씩 만들어야 이익이 가장 클까요?](https://math-ai-matrix-pi.vercel.app/tracks/or/01-product-mix-lp.html)
+> 웹 챕터: [두 상품을 몇 개씩 만들어야 이익이 가장 클까요?](https://math.weavailai.com/tracks/or/01-product-mix-lp.html)
 
 ```bash
 cd or/ch01_product_mix_lp

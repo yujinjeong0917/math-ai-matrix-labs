@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [에이전트 만들기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/agent-build) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [환불 문의 한 건의 도구 호출 순서에서 어디부터 되돌릴 수 없나요](https://math-ai-matrix-pi.vercel.app/tracks/agent-build/00-refund-workflow.html)
+> 웹 챕터: [환불 문의 한 건의 도구 호출 순서에서 어디부터 되돌릴 수 없나요](https://math.weavailai.com/tracks/agent-build/00-refund-workflow.html)
 
 ```bash
 cd agent-build/ch00_refund_workflow

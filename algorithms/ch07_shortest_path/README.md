@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [그림으로 익히는 알고리즘](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/algorithms) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [7장 최단경로](https://math-ai-matrix-pi.vercel.app/tracks/algorithms/07-shortest-path.html)
+> 웹 챕터: [7장 최단경로](https://math.weavailai.com/tracks/algorithms/07-shortest-path.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [밑바닥부터 만드는 강화학습](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/rl) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [1장 밴딧과 탐험](https://math-ai-matrix-pi.vercel.app/tracks/rl/01-bandit.html)
+> 웹 챕터: [1장 밴딧과 탐험](https://math.weavailai.com/tracks/rl/01-bandit.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

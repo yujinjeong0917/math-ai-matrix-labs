@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [기다림을 설계하다](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/waiting-ux) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [대기 화면 실험은 순서와 인원을 어떻게 정해야 할까요?](https://math-ai-matrix-pi.vercel.app/tracks/waiting-ux/04-experiment-design.html)
+> 웹 챕터: [대기 화면 실험은 순서와 인원을 어떻게 정해야 할까요?](https://math.weavailai.com/tracks/waiting-ux/04-experiment-design.html)
 
 ```bash
 cd waiting-ux/ch04_experiment_design

@@ -1,6 +1,6 @@
 # math-ai-matrix-labs
 
-[수학 × AI 매트릭스](https://math-ai-matrix-pi.vercel.app) 학습 트랙의 실습 코드예요. 웹 챕터에서 계산한 숫자를 직접 다시 만들어 볼 수 있게, 장마다 폴더 하나에 코드·테스트·README를 두었어요. 데이터는 모두 코드 안에서 만드는 합성 데이터라 같은 시드에서는 같은 결과가 나와요.
+[수학 × AI 매트릭스](https://math.weavailai.com) 학습 트랙의 실습 코드예요. 웹 챕터에서 계산한 숫자를 직접 다시 만들어 볼 수 있게, 장마다 폴더 하나에 코드·테스트·README를 두었어요. 데이터는 모두 코드 안에서 만드는 합성 데이터라 같은 시드에서는 같은 결과가 나와요.
 
 ## 어디서 시작하나요
 
@@ -11,22 +11,22 @@
 
 | 트랙 폴더 | 이름 | 장 수 | 필요한 것 | 웹 |
 |---|---|---|---|---|
-| [`llm/`](llm/) | 밑바닥부터 만드는 LLM | 14 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/llm/01-bigram.html) |
-| [`rl/`](rl/) | 밑바닥부터 만드는 강화학습 | 13 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/rl/00-map.html) |
-| [`eval/`](eval/) | 모델 평가 | 9 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/eval/01-mae-rmse.html) |
-| [`algorithms/`](algorithms/) | 그림으로 익히는 알고리즘 | 10 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/algorithms/01-complexity.html) |
-| [`pipelines/`](pipelines/) | ML 파이프라인 구축 | 9 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/pipelines/01-reproduce.html) |
-| [`productivity/`](productivity/) | 협업 도구가 어긋날 때 | 6 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/productivity/01-source-of-truth.html) |
-| [`tools/`](tools/) | AI 도구 실전 | 8 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/tools/01-models.html) |
-| [`webapp/`](webapp/) | 1인 개발 앱 출시 실전 | 13 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/webapp/01-everything-visible.html) |
-| [`finetune/`](finetune/) | 내 데이터로 LLM 파인튜닝하기 | 10 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/finetune/01-when-finetune.html) |
-| [`math/`](math/) | AI를 읽기 위한 수학 | 13 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/math/00-reading-formulas.html) |
-| [`aws/`](aws/) | AWS 배포·운영 | 15 | 1/15장만 `uv` 환경 필요 | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/aws/00-local-to-service.html) |
-| [`or/`](or/) | 경영과학 | 16 | 1/16장만 `uv` 환경 필요 | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/or/00-forecast-vs-decision.html) |
-| [`causal/`](causal/) | 인과추론 | 16 | 1/16장만 `uv` 환경 필요 | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/causal/00-prediction-intervention-counterfactual.html) |
-| [`agent-build/`](agent-build/) | 에이전트 만들기 | 12 | 1/12장만 `uv` 환경 필요 | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/agent-build/00-refund-workflow.html) |
-| [`waiting-ux/`](waiting-ux/) | 기다림을 설계하다 | 6 | 표준 라이브러리만 | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/waiting-ux/00-perceived-vs-actual.html) |
-| [`reference-study/`](reference-study/) | 디자이너의 시선으로 레퍼런스 읽기 | 6 | 표준 라이브러리만 | [웹 트랙](https://math-ai-matrix-pi.vercel.app/tracks/reference-study/00-first-impression.html) |
+| [`llm/`](llm/) | 밑바닥부터 만드는 LLM | 14 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math.weavailai.com/tracks/llm/01-bigram.html) |
+| [`rl/`](rl/) | 밑바닥부터 만드는 강화학습 | 13 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math.weavailai.com/tracks/rl/00-map.html) |
+| [`eval/`](eval/) | 모델 평가 | 9 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math.weavailai.com/tracks/eval/01-mae-rmse.html) |
+| [`algorithms/`](algorithms/) | 그림으로 익히는 알고리즘 | 10 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math.weavailai.com/tracks/algorithms/01-complexity.html) |
+| [`pipelines/`](pipelines/) | ML 파이프라인 구축 | 9 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math.weavailai.com/tracks/pipelines/01-reproduce.html) |
+| [`productivity/`](productivity/) | 협업 도구가 어긋날 때 | 6 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math.weavailai.com/tracks/productivity/01-source-of-truth.html) |
+| [`tools/`](tools/) | AI 도구 실전 | 8 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math.weavailai.com/tracks/tools/01-models.html) |
+| [`webapp/`](webapp/) | 1인 개발 앱 출시 실전 | 13 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math.weavailai.com/tracks/webapp/01-everything-visible.html) |
+| [`finetune/`](finetune/) | 내 데이터로 LLM 파인튜닝하기 | 10 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math.weavailai.com/tracks/finetune/01-when-finetune.html) |
+| [`math/`](math/) | AI를 읽기 위한 수학 | 13 | `uv` 환경 필요(numpy·torch·pytest) | [웹 트랙](https://math.weavailai.com/tracks/math/00-reading-formulas.html) |
+| [`aws/`](aws/) | AWS 배포·운영 | 15 | 1/15장만 `uv` 환경 필요 | [웹 트랙](https://math.weavailai.com/tracks/aws/00-local-to-service.html) |
+| [`or/`](or/) | 경영과학 | 16 | 1/16장만 `uv` 환경 필요 | [웹 트랙](https://math.weavailai.com/tracks/or/00-forecast-vs-decision.html) |
+| [`causal/`](causal/) | 인과추론 | 16 | 1/16장만 `uv` 환경 필요 | [웹 트랙](https://math.weavailai.com/tracks/causal/00-prediction-intervention-counterfactual.html) |
+| [`agent-build/`](agent-build/) | 에이전트 만들기 | 12 | 1/12장만 `uv` 환경 필요 | [웹 트랙](https://math.weavailai.com/tracks/agent-build/00-refund-workflow.html) |
+| [`waiting-ux/`](waiting-ux/) | 기다림을 설계하다 | 6 | 표준 라이브러리만 | [웹 트랙](https://math.weavailai.com/tracks/waiting-ux/00-perceived-vs-actual.html) |
+| [`reference-study/`](reference-study/) | 디자이너의 시선으로 레퍼런스 읽기 | 6 | 표준 라이브러리만 | [웹 트랙](https://math.weavailai.com/tracks/reference-study/00-first-impression.html) |
 
 ## 실행
 

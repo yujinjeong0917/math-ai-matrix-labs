@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [인과추론](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/causal) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [이 결론은 보이지 않는 변수와 다른 지역에서도 버틸까요?](https://math-ai-matrix-pi.vercel.app/tracks/causal/14-sensitivity-placebo-external-validity.html)
+> 웹 챕터: [이 결론은 보이지 않는 변수와 다른 지역에서도 버틸까요?](https://math.weavailai.com/tracks/causal/14-sensitivity-placebo-external-validity.html)
 
 ```bash
 cd causal/ch14_sensitivity_placebo

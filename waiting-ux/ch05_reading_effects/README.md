@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [기다림을 설계하다](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/waiting-ux) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [실험 숫자는 어떻게 읽고 가이드로 옮겨야 할까요?](https://math-ai-matrix-pi.vercel.app/tracks/waiting-ux/05-reading-effects.html)
+> 웹 챕터: [실험 숫자는 어떻게 읽고 가이드로 옮겨야 할까요?](https://math.weavailai.com/tracks/waiting-ux/05-reading-effects.html)
 
 ```bash
 cd waiting-ux/ch05_reading_effects

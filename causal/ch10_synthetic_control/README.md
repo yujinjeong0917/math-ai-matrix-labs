@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [인과추론](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/causal) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [비슷한 비교 지역이 없다면 여러 지역을 섞어 하나 만들 수 있을까요?](https://math-ai-matrix-pi.vercel.app/tracks/causal/10-synthetic-control.html)
+> 웹 챕터: [비슷한 비교 지역이 없다면 여러 지역을 섞어 하나 만들 수 있을까요?](https://math.weavailai.com/tracks/causal/10-synthetic-control.html)
 
 ```bash
 cd causal/ch10_synthetic_control

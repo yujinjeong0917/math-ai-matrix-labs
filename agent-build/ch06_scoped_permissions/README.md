@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [에이전트 만들기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/agent-build) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [에이전트가 이 고객의 주문만 만지게 하려면 어디서 막아야 하나요?](https://math-ai-matrix-pi.vercel.app/tracks/agent-build/06-scoped-permissions.html)
+> 웹 챕터: [에이전트가 이 고객의 주문만 만지게 하려면 어디서 막아야 하나요?](https://math.weavailai.com/tracks/agent-build/06-scoped-permissions.html)
 
 ```bash
 cd agent-build/ch06_scoped_permissions

@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [기다림을 설계하다](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/waiting-ux) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [스피너와 진행 막대와 스켈레톤 중 무엇이 더 짧게 느껴질까요?](https://math-ai-matrix-pi.vercel.app/tracks/waiting-ux/02-loading-feedback.html)
+> 웹 챕터: [스피너와 진행 막대와 스켈레톤 중 무엇이 더 짧게 느껴질까요?](https://math.weavailai.com/tracks/waiting-ux/02-loading-feedback.html)
 
 ```bash
 cd waiting-ux/ch02_loading_feedback

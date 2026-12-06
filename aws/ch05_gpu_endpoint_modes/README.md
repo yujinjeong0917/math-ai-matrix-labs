@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [GPU 엔드포인트는 언제 켜 둘 가치가 있나요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/05-gpu-endpoint-modes.html)
+> 웹 챕터: [GPU 엔드포인트는 언제 켜 둘 가치가 있나요?](https://math.weavailai.com/tracks/aws/05-gpu-endpoint-modes.html)
 
 ```bash
 cd aws/ch05_gpu_endpoint_modes

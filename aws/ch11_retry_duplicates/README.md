@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [재시도가 같은 문의를 두 번 처리하면 어떻게 하나요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/11-retry-duplicates.html)
+> 웹 챕터: [재시도가 같은 문의를 두 번 처리하면 어떻게 하나요?](https://math.weavailai.com/tracks/aws/11-retry-duplicates.html)
 
 ```bash
 cd aws/ch11_retry_duplicates

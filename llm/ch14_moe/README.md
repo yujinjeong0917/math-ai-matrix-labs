@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [밑바닥부터 만드는 LLM](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/llm) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [14장 전문가 혼합과 비슷한 갈래들](https://math-ai-matrix-pi.vercel.app/tracks/llm/14-moe-routing.html)
+> 웹 챕터: [14장 전문가 혼합과 비슷한 갈래들](https://math.weavailai.com/tracks/llm/14-moe-routing.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

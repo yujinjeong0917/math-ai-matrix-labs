@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [상담원 1.6명을 배치하라는 해, 그대로 써도 될까요?](https://math-ai-matrix-pi.vercel.app/tracks/or/05-integer-programming.html)
+> 웹 챕터: [상담원 1.6명을 배치하라는 해, 그대로 써도 될까요?](https://math.weavailai.com/tracks/or/05-integer-programming.html)
 
 ```bash
 cd or/ch05_integer_programming

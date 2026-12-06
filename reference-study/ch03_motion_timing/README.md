@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [디자이너의 시선으로 레퍼런스 읽기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/reference-study) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [버튼을 누르면 무엇이 얼마 동안 움직일까요?](https://math-ai-matrix-pi.vercel.app/tracks/reference-study/03-motion-timing.html)
+> 웹 챕터: [버튼을 누르면 무엇이 얼마 동안 움직일까요?](https://math.weavailai.com/tracks/reference-study/03-motion-timing.html)
 
 ```bash
 cd reference-study/ch03_motion_timing

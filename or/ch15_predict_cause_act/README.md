@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [구매를 잘 맞히는 예측으로 광고 예산을 정해도 될까요?](https://math-ai-matrix-pi.vercel.app/tracks/or/15-predict-cause-act.html)
+> 웹 챕터: [구매를 잘 맞히는 예측으로 광고 예산을 정해도 될까요?](https://math.weavailai.com/tracks/or/15-predict-cause-act.html)
 
 ```bash
 cd or/ch15_predict_cause_act

@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [비용과 지역 간 공정성을 가중치 하나로 합쳐도 될까요?](https://math-ai-matrix-pi.vercel.app/tracks/or/14-pareto-front.html)
+> 웹 챕터: [비용과 지역 간 공정성을 가중치 하나로 합쳐도 될까요?](https://math.weavailai.com/tracks/or/14-pareto-front.html)
 
 ```bash
 cd or/ch14_pareto_front

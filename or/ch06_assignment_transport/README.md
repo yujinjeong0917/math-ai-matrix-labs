@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [주문을 가장 싼 창고에 보내면 무엇이 깨질까요?](https://math-ai-matrix-pi.vercel.app/tracks/or/06-assignment-transport.html)
+> 웹 챕터: [주문을 가장 싼 창고에 보내면 무엇이 깨질까요?](https://math.weavailai.com/tracks/or/06-assignment-transport.html)
 
 ```bash
 cd or/ch06_assignment_transport

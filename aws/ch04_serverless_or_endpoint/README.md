@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [하루 20건인데 서버를 계속 켜 둬야 할까요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/04-serverless-or-endpoint.html)
+> 웹 챕터: [하루 20건인데 서버를 계속 켜 둬야 할까요?](https://math.weavailai.com/tracks/aws/04-serverless-or-endpoint.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [밑바닥부터 만드는 LLM](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/llm) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [9장 잔차와 정규화](https://math-ai-matrix-pi.vercel.app/tracks/llm/09-residual-norm.html)
+> 웹 챕터: [9장 잔차와 정규화](https://math.weavailai.com/tracks/llm/09-residual-norm.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [에이전트 만들기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/agent-build) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [대화와 도구 결과가 쌓이면 에이전트는 환불 정책의 어느 조항을 잃나요?](https://math-ai-matrix-pi.vercel.app/tracks/agent-build/08-context-limit.html)
+> 웹 챕터: [대화와 도구 결과가 쌓이면 에이전트는 환불 정책의 어느 조항을 잃나요?](https://math.weavailai.com/tracks/agent-build/08-context-limit.html)
 
 ```bash
 cd agent-build/ch08_context_limit

@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [인과추론](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/causal) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [같은 사람의 쿠폰 있을 때와 없을 때를 왜 함께 볼 수 없을까요?](https://math-ai-matrix-pi.vercel.app/tracks/causal/01-potential-outcomes.html)
+> 웹 챕터: [같은 사람의 쿠폰 있을 때와 없을 때를 왜 함께 볼 수 없을까요?](https://math.weavailai.com/tracks/causal/01-potential-outcomes.html)
 
 ```bash
 cd causal/ch01_potential_outcomes

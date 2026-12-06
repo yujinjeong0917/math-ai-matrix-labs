@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [에이전트 만들기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/agent-build) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [환불이 두 번 나갔어요](https://math-ai-matrix-pi.vercel.app/tracks/agent-build/04-double-refund.html)
+> 웹 챕터: [환불이 두 번 나갔어요](https://math.weavailai.com/tracks/agent-build/04-double-refund.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

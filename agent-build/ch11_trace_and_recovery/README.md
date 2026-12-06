@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [에이전트 만들기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/agent-build) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [틀린 환불이 나갔을 때 원인을 어떻게 찾고 어떻게 바로잡나요?](https://math-ai-matrix-pi.vercel.app/tracks/agent-build/11-trace-and-recovery.html)
+> 웹 챕터: [틀린 환불이 나갔을 때 원인을 어떻게 찾고 어떻게 바로잡나요?](https://math.weavailai.com/tracks/agent-build/11-trace-and-recovery.html)
 
 ```bash
 cd agent-build/ch11_trace_and_recovery

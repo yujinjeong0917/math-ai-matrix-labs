@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [에이전트 만들기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/agent-build) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [문의 한 건을 처리하는 데 호출이 몇 번이고 사용자는 얼마나 기다리나요?](https://math-ai-matrix-pi.vercel.app/tracks/agent-build/09-cost-and-latency.html)
+> 웹 챕터: [문의 한 건을 처리하는 데 호출이 몇 번이고 사용자는 얼마나 기다리나요?](https://math.weavailai.com/tracks/agent-build/09-cost-and-latency.html)
 
 ```bash
 cd agent-build/ch09_cost_and_latency

@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [협업 도구가 어긋날 때](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/productivity) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [2장 왜 ‘최종_수정2’ 파일이 계속 생길까](https://math-ai-matrix-pi.vercel.app/tracks/productivity/02-figma-structure.html)
+> 웹 챕터: [2장 왜 ‘최종_수정2’ 파일이 계속 생길까](https://math.weavailai.com/tracks/productivity/02-figma-structure.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

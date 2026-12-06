@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [1인 개발 앱 출시 실전](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/webapp) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [9장 누구나 만드는 시대](https://math-ai-matrix-pi.vercel.app/tracks/webapp/09-ai-coding-era.html)
+> 웹 챕터: [9장 누구나 만드는 시대](https://math.weavailai.com/tracks/webapp/09-ai-coding-era.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

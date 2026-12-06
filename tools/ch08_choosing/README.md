@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AI 도구 실전](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/tools) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [8장 도구 고르는 기준](https://math-ai-matrix-pi.vercel.app/tracks/tools/08-choosing.html)
+> 웹 챕터: [8장 도구 고르는 기준](https://math.weavailai.com/tracks/tools/08-choosing.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

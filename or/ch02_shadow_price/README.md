@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [기계 한 시간이 더 생기면 얼마의 가치가 있나요?](https://math-ai-matrix-pi.vercel.app/tracks/or/02-shadow-price.html)
+> 웹 챕터: [기계 한 시간이 더 생기면 얼마의 가치가 있나요?](https://math.weavailai.com/tracks/or/02-shadow-price.html)
 
 ```bash
 cd or/ch02_shadow_price

@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE_DIR = ROOT.parent / "math-ai-matrix" / "tracks"
-SITE = "https://math-ai-matrix-pi.vercel.app/tracks/"
+SITE = "https://math.weavailai.com/tracks/"
 REPO = "https://github.com/yujinjeong0917/math-ai-matrix-labs"
 START, END = "<!-- sync:start -->", "<!-- sync:end -->"
 NAMES = {"llm": "밑바닥부터 만드는 LLM", "rl": "밑바닥부터 만드는 강화학습", "eval": "모델 평가",

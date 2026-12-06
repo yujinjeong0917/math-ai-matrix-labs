@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AI 도구 실전](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/tools) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [4장 스킬·프로젝트 지침](https://math-ai-matrix-pi.vercel.app/tracks/tools/04-skills.html)
+> 웹 챕터: [4장 스킬·프로젝트 지침](https://math.weavailai.com/tracks/tools/04-skills.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

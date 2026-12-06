@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [인과추론](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/causal) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [쿠폰 알림을 도구로 쓰면 쿠폰의 진짜 효과를 가려낼 수 있을까요?](https://math-ai-matrix-pi.vercel.app/tracks/causal/09-instrumental-variables.html)
+> 웹 챕터: [쿠폰 알림을 도구로 쓰면 쿠폰의 진짜 효과를 가려낼 수 있을까요?](https://math.weavailai.com/tracks/causal/09-instrumental-variables.html)
 
 ```bash
 cd causal/ch09_instrumental_variables

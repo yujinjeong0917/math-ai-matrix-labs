@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AI를 읽기 위한 수학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/math) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [8장 가능한 결과가 여러 개면 무엇을 예측할까](https://math-ai-matrix-pi.vercel.app/tracks/math/08-probability-expectation.html)
+> 웹 챕터: [8장 가능한 결과가 여러 개면 무엇을 예측할까](https://math.weavailai.com/tracks/math/08-probability-expectation.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

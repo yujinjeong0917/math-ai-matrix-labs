@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [디자이너의 시선으로 레퍼런스 읽기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/reference-study) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [베끼지 않고 규칙만 가져오려면 무엇을 남길까요?](https://math-ai-matrix-pi.vercel.app/tracks/reference-study/05-gray-box-rules.html)
+> 웹 챕터: [베끼지 않고 규칙만 가져오려면 무엇을 남길까요?](https://math.weavailai.com/tracks/reference-study/05-gray-box-rules.html)
 
 ```bash
 cd reference-study/ch05_gray_box_rules

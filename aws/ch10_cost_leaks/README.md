@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [청구서는 요청 수가 아니라 어디에서 커질까요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/10-cost-leaks.html)
+> 웹 챕터: [청구서는 요청 수가 아니라 어디에서 커질까요?](https://math.weavailai.com/tracks/aws/10-cost-leaks.html)
 
 ```bash
 cd aws/ch10_cost_leaks

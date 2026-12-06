@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AI를 읽기 위한 수학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/math) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [9장 평균이 같아도 데이터가 다른 이유는](https://math-ai-matrix-pi.vercel.app/tracks/math/09-variance-covariance.html)
+> 웹 챕터: [9장 평균이 같아도 데이터가 다른 이유는](https://math.weavailai.com/tracks/math/09-variance-covariance.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

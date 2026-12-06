@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [그림으로 익히는 알고리즘](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/algorithms) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [9장 분할정복 곱셈](https://math-ai-matrix-pi.vercel.app/tracks/algorithms/09-divide-conquer.html)
+> 웹 챕터: [9장 분할정복 곱셈](https://math.weavailai.com/tracks/algorithms/09-divide-conquer.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [병목 연결을 늘리면 흐름이 그만큼 늘어날까요?](https://math-ai-matrix-pi.vercel.app/tracks/or/07-max-flow-min-cut.html)
+> 웹 챕터: [병목 연결을 늘리면 흐름이 그만큼 늘어날까요?](https://math.weavailai.com/tracks/or/07-max-flow-min-cut.html)
 
 ```bash
 cd or/ch07_max_flow_min_cut

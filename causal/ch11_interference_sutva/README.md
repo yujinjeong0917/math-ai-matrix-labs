@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [인과추론](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/causal) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [내 쿠폰이 이웃의 지출까지 바꾸면 A/B 테스트는 무엇을 재고 있을까요?](https://math-ai-matrix-pi.vercel.app/tracks/causal/11-interference-sutva.html)
+> 웹 챕터: [내 쿠폰이 이웃의 지출까지 바꾸면 A/B 테스트는 무엇을 재고 있을까요?](https://math.weavailai.com/tracks/causal/11-interference-sutva.html)
 
 ```bash
 cd causal/ch11_interference_sutva

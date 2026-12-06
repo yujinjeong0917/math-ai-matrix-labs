@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [밑바닥부터 만드는 강화학습](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/rl) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [연결 장 RLHF·DPO](https://math-ai-matrix-pi.vercel.app/tracks/rl/bridge-rlhf-dpo.html)
+> 웹 챕터: [연결 장 RLHF·DPO](https://math.weavailai.com/tracks/rl/bridge-rlhf-dpo.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

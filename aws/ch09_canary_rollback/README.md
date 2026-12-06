@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [새 모델은 몇 건을 보고 나서 전체로 바꿔야 할까요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/09-canary-rollback.html)
+> 웹 챕터: [새 모델은 몇 건을 보고 나서 전체로 바꿔야 할까요?](https://math.weavailai.com/tracks/aws/09-canary-rollback.html)
 
 ```bash
 cd aws/ch09_canary_rollback

@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [기다림을 설계하다](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/waiting-ux) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [같은 5초가 왜 어떤 화면에서는 더 길게 느껴질까요?](https://math-ai-matrix-pi.vercel.app/tracks/waiting-ux/00-perceived-vs-actual.html)
+> 웹 챕터: [같은 5초가 왜 어떤 화면에서는 더 길게 느껴질까요?](https://math.weavailai.com/tracks/waiting-ux/00-perceived-vs-actual.html)
 
 ```bash
 cd waiting-ux/ch00_perceived_vs_actual

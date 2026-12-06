@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [누가 무엇을 할 수 있어야 할까요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/03-iam-least-privilege.html)
+> 웹 챕터: [누가 무엇을 할 수 있어야 할까요?](https://math.weavailai.com/tracks/aws/03-iam-least-privilege.html)
 
 ```bash
 cd aws/ch03_iam_least_privilege

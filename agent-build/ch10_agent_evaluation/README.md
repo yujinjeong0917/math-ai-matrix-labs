@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [에이전트 만들기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/agent-build) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [에이전트가 맞게 처리했는지 어떻게 재야 하나요?](https://math-ai-matrix-pi.vercel.app/tracks/agent-build/10-agent-evaluation.html)
+> 웹 챕터: [에이전트가 맞게 처리했는지 어떻게 재야 하나요?](https://math.weavailai.com/tracks/agent-build/10-agent-evaluation.html)
 
 ```bash
 cd agent-build/ch10_agent_evaluation

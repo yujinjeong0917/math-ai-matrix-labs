@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [에이전트 만들기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/agent-build) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [도구에 넘기는 값이 형식은 맞는데 뜻이 틀리면 누가 잡나요](https://math-ai-matrix-pi.vercel.app/tracks/agent-build/02-tool-arguments.html)
+> 웹 챕터: [도구에 넘기는 값이 형식은 맞는데 뜻이 틀리면 누가 잡나요](https://math.weavailai.com/tracks/agent-build/02-tool-arguments.html)
 
 ```bash
 cd agent-build/ch02_tool_arguments

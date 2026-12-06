@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [내 노트북에서 잘 돌던 모델이 서비스가 되려면 무엇이 더 필요할까요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/00-local-to-service.html)
+> 웹 챕터: [내 노트북에서 잘 돌던 모델이 서비스가 되려면 무엇이 더 필요할까요?](https://math.weavailai.com/tracks/aws/00-local-to-service.html)
 
 ```bash
 cd aws/ch00_local_to_service

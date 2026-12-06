@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AI를 읽기 위한 수학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/math) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [11장 직사각형 행렬의 핵심 방향을 어떻게 나눌까](https://math-ai-matrix-pi.vercel.app/tracks/math/11-svd.html)
+> 웹 챕터: [11장 직사각형 행렬의 핵심 방향을 어떻게 나눌까](https://math.weavailai.com/tracks/math/11-svd.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

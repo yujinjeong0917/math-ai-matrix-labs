@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FILES = {
 "webapp/ch10_launch_page/README.md": """# 10장. 소개 페이지 출시 점검
 
-웹 챕터: https://math-ai-matrix-pi.vercel.app/tracks/webapp/10-launch-page.html
+웹 챕터: https://math.weavailai.com/tracks/webapp/10-launch-page.html
 
 소개·개인정보·지원·계정 삭제 URL이 공개돼 있고 같은 앱 이름을 쓰는지 검사합니다. 네트워크를 호출하지 않고 제출용 스냅샷 사전을 판정합니다.
 
@@ -40,7 +40,7 @@ def test_login_wall_or_name_drift_fails():
 ''',
 "webapp/ch11_store_submission/README.md": """# 11장. 스토어 제출 묶음 점검
 
-웹 챕터: https://math-ai-matrix-pi.vercel.app/tracks/webapp/11-store-submission.html
+웹 챕터: https://math.weavailai.com/tracks/webapp/11-store-submission.html
 
 항목을 체크했다는 말 대신 근거 URL·파일 위치가 있는지를 확인합니다. 정책 값은 저장하지 않고 제출 당일 공식 콘솔에서 사람이 다시 확인할 항목으로 남깁니다.
 """,
@@ -70,7 +70,7 @@ def test_todo_is_not_ready():
 ''',
 "webapp/ch12_product_analytics/README.md": """# 12장. 제품 분석 이벤트 계약
 
-웹 챕터: https://math-ai-matrix-pi.vercel.app/tracks/webapp/12-product-analytics.html
+웹 챕터: https://math.weavailai.com/tracks/webapp/12-product-analytics.html
 
 이벤트 이름·발생 조건·허용 속성을 계약으로 만들고, 중복 완료와 금지 개인정보를 찾습니다.
 """,
@@ -119,7 +119,7 @@ def test_funnel_counts_unique_users():
 ''',
 "webapp/ch13_release_learning/README.md": """# 13장. 출시 뒤 다음 실험 고르기
 
-웹 챕터: https://math-ai-matrix-pi.vercel.app/tracks/webapp/13-release-learning.html
+웹 챕터: https://math.weavailai.com/tracks/webapp/13-release-learning.html
 
 단계별 고유 사용자 수로 퍼널을 계산하고 가장 큰 직전 단계 이탈을 찾습니다. 이 결과는 원인 판정이 아니라 다음 조사 후보입니다.
 """,

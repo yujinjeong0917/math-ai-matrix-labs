@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AI를 읽기 위한 수학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/math) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [3장 내적 여러 번을 한 번에 할 수 있을까](https://math-ai-matrix-pi.vercel.app/tracks/math/03-matrices.html)
+> 웹 챕터: [3장 내적 여러 번을 한 번에 할 수 있을까](https://math.weavailai.com/tracks/math/03-matrices.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

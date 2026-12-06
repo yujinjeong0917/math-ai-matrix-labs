@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [모델 평가](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/eval) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [6장 NMBE와 CV(RMSE)](https://math-ai-matrix-pi.vercel.app/tracks/eval/06-normalized-bias.html)
+> 웹 챕터: [6장 NMBE와 CV(RMSE)](https://math.weavailai.com/tracks/eval/06-normalized-bias.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

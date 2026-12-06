@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [요청 한 건은 어디를 지나 답이 될까요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/01-request-path.html)
+> 웹 챕터: [요청 한 건은 어디를 지나 답이 될까요?](https://math.weavailai.com/tracks/aws/01-request-path.html)
 
 ```bash
 cd aws/ch01_request_path

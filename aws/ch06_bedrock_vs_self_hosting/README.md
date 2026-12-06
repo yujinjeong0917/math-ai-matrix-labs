@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [Bedrock과 직접 호스팅은 무엇을 서로 대신하지 못하나요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/06-bedrock-vs-self-hosting.html)
+> 웹 챕터: [Bedrock과 직접 호스팅은 무엇을 서로 대신하지 못하나요?](https://math.weavailai.com/tracks/aws/06-bedrock-vs-self-hosting.html)
 
 ```bash
 cd aws/ch06_bedrock_vs_self_hosting

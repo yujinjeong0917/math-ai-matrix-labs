@@ -1,7 +1,7 @@
 {
  "source": "math-ai-matrix 의 세 화면 파일에서 <main> 안 <a href> 를 일회성 스크립트로 뽑은 스냅샷(2026-11-18). 전역 메뉴(header)와 푸터는 <main> 밖이라 넣지 않았다.",
  "date": "2026-11-18",
- "origin": "https://math-ai-matrix-pi.vercel.app",
+ "origin": "https://math.weavailai.com",
  "kinds": {
   "same_page": "같은 쪽 안으로 가는 # 링크",
   "external": "사이트 밖 링크",

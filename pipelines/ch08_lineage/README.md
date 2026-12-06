@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [ML 파이프라인 구축](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/pipelines) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [8장 데이터 리니지](https://math-ai-matrix-pi.vercel.app/tracks/pipelines/08-lineage.html)
+> 웹 챕터: [8장 데이터 리니지](https://math.weavailai.com/tracks/pipelines/08-lineage.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

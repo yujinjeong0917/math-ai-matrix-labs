@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [모델 파일과 실행 환경은 어디에 두고 어떻게 버전을 맞출까요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/02-artifacts-s3-ecr.html)
+> 웹 챕터: [모델 파일과 실행 환경은 어디에 두고 어떻게 버전을 맞출까요?](https://math.weavailai.com/tracks/aws/02-artifacts-s3-ecr.html)
 
 ```bash
 cd aws/ch02_artifact_versions

@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [솔버가 멈췄다면 그 답이 최선일까요?](https://math-ai-matrix-pi.vercel.app/tracks/or/04-local-vs-global.html)
+> 웹 챕터: [솔버가 멈췄다면 그 답이 최선일까요?](https://math.weavailai.com/tracks/or/04-local-vs-global.html)
 
 ```bash
 cd or/ch04_local_vs_global

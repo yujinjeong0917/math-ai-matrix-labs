@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AI를 읽기 위한 수학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/math) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [1장 숫자 여러 개를 한 대상으로 묶으려면](https://math-ai-matrix-pi.vercel.app/tracks/math/01-vectors.html)
+> 웹 챕터: [1장 숫자 여러 개를 한 대상으로 묶으려면](https://math.weavailai.com/tracks/math/01-vectors.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

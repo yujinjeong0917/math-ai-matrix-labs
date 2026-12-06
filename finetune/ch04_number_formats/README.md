@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [내 데이터로 LLM 파인튜닝하기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/finetune) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [4장 숫자 형식](https://math-ai-matrix-pi.vercel.app/tracks/finetune/04-number-formats.html)
+> 웹 챕터: [4장 숫자 형식](https://math.weavailai.com/tracks/finetune/04-number-formats.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

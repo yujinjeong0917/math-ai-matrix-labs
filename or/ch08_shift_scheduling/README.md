@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [교대 근무표는 규칙과 희망을 어떻게 같이 지킬까요?](https://math-ai-matrix-pi.vercel.app/tracks/or/08-shift-scheduling.html)
+> 웹 챕터: [교대 근무표는 규칙과 희망을 어떻게 같이 지킬까요?](https://math.weavailai.com/tracks/or/08-shift-scheduling.html)
 
 ```bash
 cd or/ch08_shift_scheduling

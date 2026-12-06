@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [CloudWatch에서 어떤 실패를 먼저 봐야 하나요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/08-cloudwatch-first-failures.html)
+> 웹 챕터: [CloudWatch에서 어떤 실패를 먼저 봐야 하나요?](https://math.weavailai.com/tracks/aws/08-cloudwatch-first-failures.html)
 
 ```bash
 cd aws/ch08_cloudwatch_first_failures

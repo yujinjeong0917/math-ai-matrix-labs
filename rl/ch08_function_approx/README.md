@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [밑바닥부터 만드는 강화학습](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/rl) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [8장 함수 근사·죽음의 삼각형](https://math-ai-matrix-pi.vercel.app/tracks/rl/08-function-approx.html)
+> 웹 챕터: [8장 함수 근사·죽음의 삼각형](https://math.weavailai.com/tracks/rl/08-function-approx.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

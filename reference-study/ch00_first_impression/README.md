@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [디자이너의 시선으로 레퍼런스 읽기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/reference-study) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [화면을 처음 3초 봤을 때 무엇이 눈에 들어올까요?](https://math-ai-matrix-pi.vercel.app/tracks/reference-study/00-first-impression.html)
+> 웹 챕터: [화면을 처음 3초 봤을 때 무엇이 눈에 들어올까요?](https://math.weavailai.com/tracks/reference-study/00-first-impression.html)
 
 ```bash
 cd reference-study/ch00_first_impression

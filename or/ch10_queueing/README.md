@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [이용률을 올리면 왜 대기가 폭증할까요?](https://math-ai-matrix-pi.vercel.app/tracks/or/10-queueing-utilization.html)
+> 웹 챕터: [이용률을 올리면 왜 대기가 폭증할까요?](https://math.weavailai.com/tracks/or/10-queueing-utilization.html)
 
 ```bash
 cd or/ch10_queueing

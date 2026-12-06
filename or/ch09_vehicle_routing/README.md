@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [배송 경로를 어떻게 묶어야 가장 짧을까요?](https://math-ai-matrix-pi.vercel.app/tracks/or/09-vehicle-routing.html)
+> 웹 챕터: [배송 경로를 어떻게 묶어야 가장 짧을까요?](https://math.weavailai.com/tracks/or/09-vehicle-routing.html)
 
 ```bash
 cd or/ch09_vehicle_routing

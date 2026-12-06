@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [경영과학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/or) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [수요 예측이 틀려도 재고 계획이 버틸까요?](https://math-ai-matrix-pi.vercel.app/tracks/or/13-robust-stock.html)
+> 웹 챕터: [수요 예측이 틀려도 재고 계획이 버틸까요?](https://math.weavailai.com/tracks/or/13-robust-stock.html)
 
 ```bash
 cd or/ch13_robust_stock

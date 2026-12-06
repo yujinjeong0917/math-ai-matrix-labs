@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [에이전트 만들기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/agent-build) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [조회할 때와 환불할 때 사이에 주문 상태가 바뀌면 어떻게 되나요](https://math-ai-matrix-pi.vercel.app/tracks/agent-build/03-stale-order-state.html)
+> 웹 챕터: [조회할 때와 환불할 때 사이에 주문 상태가 바뀌면 어떻게 되나요](https://math.weavailai.com/tracks/agent-build/03-stale-order-state.html)
 
 ```bash
 cd agent-build/ch03_stale_order_state

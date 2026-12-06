@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [인과추론](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/causal) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [회귀식에 무엇을 넣고 무엇을 빼야 할까요?](https://math-ai-matrix-pi.vercel.app/tracks/causal/03-dag-adjustment.html)
+> 웹 챕터: [회귀식에 무엇을 넣고 무엇을 빼야 할까요?](https://math.weavailai.com/tracks/causal/03-dag-adjustment.html)
 
 ```bash
 cd causal/ch03_dag_adjustment

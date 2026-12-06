@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AI를 읽기 위한 수학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/math) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [10장 점구름을 한 줄로 줄이면 무엇을 남길까](https://math-ai-matrix-pi.vercel.app/tracks/math/10-pca-eigenvectors.html)
+> 웹 챕터: [10장 점구름을 한 줄로 줄이면 무엇을 남길까](https://math.weavailai.com/tracks/math/10-pca-eigenvectors.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

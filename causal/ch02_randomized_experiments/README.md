@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [인과추론](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/causal) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [무작위 실험이면 다 끝나나요?](https://math-ai-matrix-pi.vercel.app/tracks/causal/02-randomized-experiments.html)
+> 웹 챕터: [무작위 실험이면 다 끝나나요?](https://math.weavailai.com/tracks/causal/02-randomized-experiments.html)
 
 ```bash
 cd causal/ch02_randomized_experiments

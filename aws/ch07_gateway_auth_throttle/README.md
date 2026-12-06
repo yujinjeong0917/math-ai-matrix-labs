@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [API Gateway·인증·사용량 제한을 어디에 둘까요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/07-api-gateway-auth-throttle.html)
+> 웹 챕터: [API Gateway·인증·사용량 제한을 어디에 둘까요?](https://math.weavailai.com/tracks/aws/07-api-gateway-auth-throttle.html)
 
 ```bash
 cd aws/ch07_gateway_auth_throttle

@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [인과추론](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/causal) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [지역을 나눌 수 없다면 시간대마다 켰다 꺼서 효과를 잴 수 있을까요?](https://math-ai-matrix-pi.vercel.app/tracks/causal/12-switchback-washout.html)
+> 웹 챕터: [지역을 나눌 수 없다면 시간대마다 켰다 꺼서 효과를 잴 수 있을까요?](https://math.weavailai.com/tracks/causal/12-switchback-washout.html)
 
 ```bash
 cd causal/ch12_switchback_washout

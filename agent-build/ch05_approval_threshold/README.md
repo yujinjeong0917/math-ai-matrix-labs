@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [에이전트 만들기](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/agent-build) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [금액이 얼마부터 사람에게 물어야 하나요?](https://math-ai-matrix-pi.vercel.app/tracks/agent-build/05-approval-threshold.html)
+> 웹 챕터: [금액이 얼마부터 사람에게 물어야 하나요?](https://math.weavailai.com/tracks/agent-build/05-approval-threshold.html)
 
 ```bash
 cd agent-build/ch05_approval_threshold

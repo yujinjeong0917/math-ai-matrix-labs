@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [협업 도구가 어긋날 때](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/productivity) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [6장 Figma·Notion·Sheets 사이, 무엇을 자동화할까](https://math-ai-matrix-pi.vercel.app/tracks/productivity/06-connect.html)
+> 웹 챕터: [6장 Figma·Notion·Sheets 사이, 무엇을 자동화할까](https://math.weavailai.com/tracks/productivity/06-connect.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

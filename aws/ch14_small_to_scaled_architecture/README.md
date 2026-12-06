@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [하루 20건의 구성을 2만 건까지 그대로 키우면 무엇이 먼저 막히나요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/14-small-to-scaled-architecture.html)
+> 웹 챕터: [하루 20건의 구성을 2만 건까지 그대로 키우면 무엇이 먼저 막히나요?](https://math.weavailai.com/tracks/aws/14-small-to-scaled-architecture.html)
 
 ```bash
 cd aws/ch14_small_to_scaled_architecture

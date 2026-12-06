@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AI를 읽기 위한 수학](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/math) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [2장 가중치를 곱한다는 게 무슨 말이에요?](https://math-ai-matrix-pi.vercel.app/tracks/math/02-dot-product.html)
+> 웹 챕터: [2장 가중치를 곱한다는 게 무슨 말이에요?](https://math.weavailai.com/tracks/math/02-dot-product.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

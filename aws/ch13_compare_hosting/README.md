@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AWS 배포·운영](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/aws) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [AWS 밖 서비스에도 같은 조건표를 던지면 무엇이 남나요?](https://math-ai-matrix-pi.vercel.app/tracks/aws/13-compare-hosting.html)
+> 웹 챕터: [AWS 밖 서비스에도 같은 조건표를 던지면 무엇이 남나요?](https://math.weavailai.com/tracks/aws/13-compare-hosting.html)
 
 ```bash
 cd aws/ch13_compare_hosting

@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [AI 도구 실전](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/tools) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [7장 영상·이미지 도구](https://math-ai-matrix-pi.vercel.app/tracks/tools/07-image-video.html)
+> 웹 챕터: [7장 영상·이미지 도구](https://math.weavailai.com/tracks/tools/07-image-video.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

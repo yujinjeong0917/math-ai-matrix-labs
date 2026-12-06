@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [기다림을 설계하다](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/waiting-ux) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [움직이는 로딩 화면은 왜 대기를 더 짧게 느끼게 한다고 설명될까요?](https://math-ai-matrix-pi.vercel.app/tracks/waiting-ux/01-time-attention.html)
+> 웹 챕터: [움직이는 로딩 화면은 왜 대기를 더 짧게 느끼게 한다고 설명될까요?](https://math.weavailai.com/tracks/waiting-ux/01-time-attention.html)
 
 ```bash
 cd waiting-ux/ch01_time_attention

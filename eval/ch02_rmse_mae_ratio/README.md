@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [모델 평가](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/eval) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [2장 RMSE/MAE 비율](https://math-ai-matrix-pi.vercel.app/tracks/eval/02-rmse-mae-ratio.html)
+> 웹 챕터: [2장 RMSE/MAE 비율](https://math.weavailai.com/tracks/eval/02-rmse-mae-ratio.html)
 
 ```bash
 uv sync   # 저장소 루트에서 한 번

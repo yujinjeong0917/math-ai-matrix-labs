@@ -2,7 +2,7 @@
 
 <!-- sync:start -->
 > [인과추론](https://github.com/yujinjeong0917/math-ai-matrix-labs/tree/main/causal) 트랙 · 전체 목차는 [저장소 README](https://github.com/yujinjeong0917/math-ai-matrix-labs)
-> 웹 챕터: [누구에게 효과가 큰지 찾아 쿠폰을 그 고객에게만 줘도 될까요?](https://math-ai-matrix-pi.vercel.app/tracks/causal/13-cate-uplift.html)
+> 웹 챕터: [누구에게 효과가 큰지 찾아 쿠폰을 그 고객에게만 줘도 될까요?](https://math.weavailai.com/tracks/causal/13-cate-uplift.html)
 
 ```bash
 cd causal/ch13_cate_uplift

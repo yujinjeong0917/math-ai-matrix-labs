@@ -8,7 +8,7 @@
    "facts": {
      "apple_small_business": "직전 해 수익 100만 달러 이하 또는 신규 개발자는 Small Business Program으로 유료 앱·앱 안 결제 수수료 15%",
      "apple_url": "https://developer.apple.com/app-store/small-business-program/",
-     "google_first_1m": "연 수익 첫 100만 달러까지 15% 단계. 호주·EEA·일본·영국·미국의 자동 갱신 구독은 '10% + 결제 수수료 5%'로 지역마다 달라요",
+     "google_first_1m": "연 수익 첫 100만 달러까지 15% 단계. 호주·EEA·일본·영국·미국의 자동 갱신 구독은 '10% + 결제 수수료 5%'이고, 한국도 2026-12-31부터 10%에 결제 수수료가 더해져요(2026-12-29 확인)",
      "google_url": "https://support.google.com/googleplay/android-developer/answer/112622"},
    "note": "회사 공식 문서 기준, 지역·조건별 예외는 문서를 직접 확인"},
   {"id": "c8_account_cost", "gate": "확인", "question": "개발자 계정 비용과 개발 장비(iOS 빌드용 Mac 등)를 예산에 넣었다",

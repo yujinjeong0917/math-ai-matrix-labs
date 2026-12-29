@@ -2,8 +2,8 @@
  "meta": {
   "python": "3.12.13",
   "platform": "Darwin arm64",
-  "checked": "2026-10-10",
-  "fees_file": "fees_2026-10-10.json",
+  "checked": "2026-12-29",
+  "fees_file": "fees_2026-12-29.json",
   "note": "구독 가격·구독자 수·환율·맥 사용 연수는 이 장의 가정이에요. 율은 공식 문서 값이에요."
  },
  "e0_shares": {
@@ -116,7 +116,7 @@
    "net_share_of_gross": 0.7727,
    "unverified": false,
    "id": "gp_15_tier",
-   "label": "구글 플레이 결제(자동 갱신 구독, 매출과 관계없이 15%)",
+   "label": "구글 플레이 결제(자동 갱신 구독, 2026-12-31 전까지 15%)",
    "store_rate_used": 0.15,
    "pg_rate_used": 0.0,
    "sources": [
@@ -127,14 +127,14 @@
    "gross": 4900,
    "vat": 445,
    "base": 4455,
-   "store_fee": 490,
+   "store_fee": 445,
    "pg_fee": 167,
-   "net": 3798,
-   "net_share_of_gross": 0.7751,
+   "net": 3842,
+   "net_share_of_gross": 0.7842,
    "unverified": false,
    "id": "gp_alt_billing_kr",
-   "label": "구글 플레이 대체 결제(한국, 15%에서 4% 인하를 4%p로 읽어 11%) + PG",
-   "store_rate_used": 0.11,
+   "label": "구글 플레이 대체 결제(한국, 2026-12-31부터 구독 10%) + PG",
+   "store_rate_used": 0.1,
    "pg_rate_used": 0.034,
    "sources": [
     "gp_alt_billing_kr",
@@ -203,7 +203,7 @@
    "net_share_of_gross": null,
    "unverified": true,
    "id": "gp_kr_after_2026_12_31",
-   "label": "구글 플레이 한국 새 수수료 구조(2026-12-31부터, 결제 수수료 미발표)",
+   "label": "구글 플레이 결제 새 구조(한국, 2026-12-31부터 구독 10% + 결제 수수료. 한국 결제 수수료는 구글 문서에 아직 없음)",
    "store_rate_used": null,
    "pg_rate_used": 0.0,
    "sources": [
@@ -243,7 +243,7 @@
     "net_share_of_gross": 0.7727,
     "unverified": false,
     "id": "gp_15_tier",
-    "label": "구글 플레이 결제(자동 갱신 구독, 매출과 관계없이 15%)",
+    "label": "구글 플레이 결제(자동 갱신 구독, 2026-12-31 전까지 15%)",
     "store_rate_used": 0.15,
     "pg_rate_used": 0.0,
     "sources": [
@@ -254,14 +254,14 @@
     "gross": 980000,
     "vat": 89091,
     "base": 890909,
-    "store_fee": 98000,
+    "store_fee": 89091,
     "pg_fee": 33320,
-    "net": 759589,
-    "net_share_of_gross": 0.7751,
+    "net": 768498,
+    "net_share_of_gross": 0.7842,
     "unverified": false,
     "id": "gp_alt_billing_kr",
-    "label": "구글 플레이 대체 결제(한국, 15%에서 4% 인하를 4%p로 읽어 11%) + PG",
-    "store_rate_used": 0.11,
+    "label": "구글 플레이 대체 결제(한국, 2026-12-31부터 구독 10%) + PG",
+    "store_rate_used": 0.1,
     "pg_rate_used": 0.034,
     "sources": [
      "gp_alt_billing_kr",
@@ -330,7 +330,7 @@
     "net_share_of_gross": null,
     "unverified": true,
     "id": "gp_kr_after_2026_12_31",
-    "label": "구글 플레이 한국 새 수수료 구조(2026-12-31부터, 결제 수수료 미발표)",
+    "label": "구글 플레이 결제 새 구조(한국, 2026-12-31부터 구독 10% + 결제 수수료. 한국 결제 수수료는 구글 문서에 아직 없음)",
     "store_rate_used": null,
     "pg_rate_used": 0.0,
     "sources": [
@@ -366,7 +366,7 @@
     "net_share_of_gross": 0.7727,
     "unverified": false,
     "id": "gp_15_tier",
-    "label": "구글 플레이 결제(자동 갱신 구독, 매출과 관계없이 15%)",
+    "label": "구글 플레이 결제(자동 갱신 구독, 2026-12-31 전까지 15%)",
     "store_rate_used": 0.15,
     "pg_rate_used": 0.0,
     "sources": [
@@ -377,14 +377,14 @@
     "gross": 980000,
     "vat": 89091,
     "base": 890909,
-    "store_fee": 98000,
+    "store_fee": 89091,
     "pg_fee": 33320,
-    "net": 759589,
-    "net_share_of_gross": 0.7751,
+    "net": 768498,
+    "net_share_of_gross": 0.7842,
     "unverified": false,
     "id": "gp_alt_billing_kr",
-    "label": "구글 플레이 대체 결제(한국, 15%에서 4% 인하를 4%p로 읽어 11%) + PG",
-    "store_rate_used": 0.11,
+    "label": "구글 플레이 대체 결제(한국, 2026-12-31부터 구독 10%) + PG",
+    "store_rate_used": 0.1,
     "pg_rate_used": 0.034,
     "sources": [
      "gp_alt_billing_kr",
@@ -453,7 +453,7 @@
     "net_share_of_gross": null,
     "unverified": true,
     "id": "gp_kr_after_2026_12_31",
-    "label": "구글 플레이 한국 새 수수료 구조(2026-12-31부터, 결제 수수료 미발표)",
+    "label": "구글 플레이 결제 새 구조(한국, 2026-12-31부터 구독 10% + 결제 수수료. 한국 결제 수수료는 구글 문서에 아직 없음)",
     "store_rate_used": null,
     "pg_rate_used": 0.0,
     "sources": [
@@ -642,7 +642,7 @@
       {
        "item": "디지털 상품 결제",
        "status": "충족",
-       "why": "플레이 결제가 기본이에요. 한국 사용자에게는 대체 결제를 함께 열 수 있고 수수료가 4% 인하돼요",
+       "why": "플레이 결제가 기본이에요. 한국 사용자에게는 대체 결제를 함께 열 수 있고, 2026-12-31부터 구독 수수료는 10%예요",
        "sources": [
         "gp_payments_policy",
         "gp_service_fee",
@@ -653,7 +653,7 @@
       {
        "item": "한국 수수료 구조 변경",
        "status": "확인 필요",
-       "why": "2026-12-31부터 한국에도 새 수수료 구조가 적용되는데, 결제 수수료는 아직 발표되지 않았어요",
+       "why": "2026-12-31부터 한국에도 새 수수료 구조가 적용돼요. 구독 서비스 수수료는 10%이고, 플레이 결제에 붙는 한국 결제 수수료는 구글 문서에 아직 없어요",
        "sources": [
         "gp_new_fee_rollout"
        ]
@@ -984,7 +984,7 @@
       {
        "item": "디지털 상품 결제",
        "status": "충족",
-       "why": "플레이 결제가 기본이에요. 한국 사용자에게는 대체 결제를 함께 열 수 있고 수수료가 4% 인하돼요",
+       "why": "플레이 결제가 기본이에요. 한국 사용자에게는 대체 결제를 함께 열 수 있고, 2026-12-31부터 구독 수수료는 10%예요",
        "sources": [
         "gp_payments_policy",
         "gp_service_fee",
@@ -995,7 +995,7 @@
       {
        "item": "한국 수수료 구조 변경",
        "status": "확인 필요",
-       "why": "2026-12-31부터 한국에도 새 수수료 구조가 적용되는데, 결제 수수료는 아직 발표되지 않았어요",
+       "why": "2026-12-31부터 한국에도 새 수수료 구조가 적용돼요. 구독 서비스 수수료는 10%이고, 플레이 결제에 붙는 한국 결제 수수료는 구글 문서에 아직 없어요",
        "sources": [
         "gp_new_fee_rollout"
        ]

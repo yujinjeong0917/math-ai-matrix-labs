@@ -1,6 +1,6 @@
 """월 매출 가정에서 스토어 수수료와 웹 결제(PG) 수수료를 비교하는 계산기 (1인 개발 앱 출시 실전 8장).
 
-바뀌는 값(수수료율, 계정 비용, 장비 가격, 환율 가정)은 코드에 적지 않고 data/fees_2026-10-10.json 에서 읽는다.
+바뀌는 값(수수료율, 계정 비용, 장비 가격, 환율 가정)은 코드에 적지 않고 data/fees_2026-12-29.json 에서 읽는다.
 값이 바뀌면 날짜가 다른 새 파일을 만들고 FEES_FILE 만 바꾼다.
 
 계산의 기준(이 장에서 정한 가정):
@@ -16,7 +16,7 @@ import json
 from pathlib import Path
 
 HERE = Path(__file__).parent
-FEES_FILE = HERE / "data" / "fees_2026-10-10.json"
+FEES_FILE = HERE / "data" / "fees_2026-12-29.json"
 
 
 def load_fees(path=FEES_FILE):

@@ -16,7 +16,7 @@ import webapp_ch08_select as S
 
 HERE = Path(__file__).parent
 RESULTS = json.loads((HERE / "results" / "ch08.json").read_text(encoding="utf-8"))
-SOURCES = json.loads((HERE / "data" / "sources_2026-10-10.json").read_text(encoding="utf-8"))
+SOURCES = json.loads((HERE / "data" / "sources_2026-12-29.json").read_text(encoding="utf-8"))
 FEES = F.load_fees()
 SOURCE_IDS = {f["id"] for f in SOURCES["facts"]}
 
@@ -26,7 +26,7 @@ SOURCE_IDS = {f["id"] for f in SOURCES["facts"]}
 def test_every_fact_has_url_and_date():
     for f in SOURCES["facts"]:
         assert f["url"].startswith("https://"), f["id"]
-        assert f["checked"] == "2026-10-10", f["id"]
+        assert f["checked"] in ("2026-10-10", "2026-12-29"), f["id"]
         assert f["claim"], f["id"]
 
 
@@ -73,12 +73,12 @@ def test_one_payment_hand_calculation():
 
 
 def test_alternative_billing_pays_both_fees():
-    """대체 결제는 줄어든 스토어 수수료와 PG 수수료를 둘 다 낸다. 4%p 감면이 PG 3.4%와 거의 상쇄된다."""
+    """대체 결제는 줄어든 스토어 수수료와 PG 수수료를 둘 다 낸다. 스토어 몫이 5%p 줄어도 PG 3.4%가 대부분을 도로 가져간다."""
     rows = {r["id"]: r for r in F.channel_table(4900, FEES)}
     alt = rows["gp_alt_billing_kr"]
     assert alt["store_fee"] > 0 and alt["pg_fee"] > 0
-    # 허용 오차 50원: 4%p 감면(약 178원)과 PG 3.4%(167원)의 차이가 작다는 것을 확인하는 느슨한 경계
-    assert abs(alt["net"] - rows["gp_15_tier"]["net"]) < 50
+    # 5%p 감면(222.7원)에서 PG 3.4%(166.6원)를 빼면 56.1원
+    assert alt["net"] == 3842 and alt["net"] - rows["gp_15_tier"]["net"] == 56
 
 
 # 율을 모르면 0원 수수료로 착각하지 않고 net이 None으로 남아야 한다

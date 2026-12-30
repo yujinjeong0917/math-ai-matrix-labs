@@ -25,6 +25,7 @@
 | [`or/`](or/) | 경영과학 | 16 | 1/16장만 `uv` 환경 필요 | [웹 트랙](https://math.weavailai.com/tracks/or/00-forecast-vs-decision.html) |
 | [`causal/`](causal/) | 인과추론 | 16 | 1/16장만 `uv` 환경 필요 | [웹 트랙](https://math.weavailai.com/tracks/causal/00-prediction-intervention-counterfactual.html) |
 | [`time-series/`](time-series/) | 시계열 예측 | 13 | 2/13장만 `uv` 환경 필요 | [웹 트랙](https://math.weavailai.com/tracks/time-series/00-regression-forecasting.html) |
+| [`world-models/`](world-models/) | 월드 모델 | 11 | 1/11장만 `uv` 환경 필요 | [웹 트랙](https://math.weavailai.com/tracks/world-models/00-what-is-world-model.html) |
 | [`agent-build/`](agent-build/) | 에이전트 만들기 | 12 | 1/12장만 `uv` 환경 필요 | [웹 트랙](https://math.weavailai.com/tracks/agent-build/00-refund-workflow.html) |
 | [`waiting-ux/`](waiting-ux/) | 기다림을 설계하다 | 6 | 표준 라이브러리만 | [웹 트랙](https://math.weavailai.com/tracks/waiting-ux/00-perceived-vs-actual.html) |
 | [`reference-study/`](reference-study/) | 디자이너의 시선으로 레퍼런스 읽기 | 6 | 표준 라이브러리만 | [웹 트랙](https://math.weavailai.com/tracks/reference-study/00-first-impression.html) |
@@ -32,7 +33,7 @@
 ## 실행
 
 ```bash
-# `uv` 환경(numpy·torch·pytest)이 필요한 장이 있는 트랙: llm, rl, eval, algorithms, pipelines, productivity, tools, webapp, finetune, math, aws, or, causal, time-series, agent-build
+# `uv` 환경(numpy·torch·pytest)이 필요한 장이 있는 트랙: llm, rl, eval, algorithms, pipelines, productivity, tools, webapp, finetune, math, aws, or, causal, time-series, world-models, agent-build
 uv sync                      # Python 3.12, 버전은 uv.lock으로 고정
 uv run python scripts/run_all_tests.py   # 모든 장 테스트를 장 폴더마다 따로 실행
 

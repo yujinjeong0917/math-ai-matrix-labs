@@ -1,7 +1,7 @@
 확인한 날,항목,우리 값(results/ch08.json 또는 data/),지금 공식 문서 값,같은가,확인한 URL,메모
 2026-10-10(예시),애플 소규모 사업자 프로그램 수수료,15%,(직접 적기),(직접 적기),https://developer.apple.com/app-store/small-business-program/,전년도 수익 100만 달러 이하
-2026-12-29(예시),구글 플레이 한국 구독 수수료,15%(2026-12-31 전까지),(직접 적기),(직접 적기),https://support.google.com/googleplay/android-developer/answer/112622,2026-12-31부터 한국 새 구조
-2026-12-29(예시),구글 플레이 한국 결제 수수료(billing fee),구글 문서에 없음(언론 보도 5%),(직접 적기),(직접 적기),https://support.google.com/googleplay/android-developer/answer/16954621,발표되면 fees 파일을 새 날짜로
+2026-12-30(예시),구글 플레이 한국 구독 수수료,15%(2026-12-31 전까지),(직접 적기),(직접 적기),https://support.google.com/googleplay/android-developer/answer/112622,2026-12-31부터 한국 새 구조
+2026-12-30(예시),구글 플레이 한국 결제 수수료(billing fee),5%(2026-12-31부터),(직접 적기),(직접 적기),https://blog.google/intl/ko-kr/products/android-play-hardware/play-developer-update-2026-kr/,바뀌면 fees 파일을 새 날짜로
 2026-10-10(예시),애플 한국 외부 결제 수수료,부가세 포함 금액의 26%,(직접 적기),(직접 적기),https://developer.apple.com/support/storekit-external-entitlement-kr/,
 2026-10-10(예시),애플 미국 링크 구매 수수료,확인 필요,(직접 적기),(직접 적기),https://developer.apple.com/app-store/review/guidelines/,법원 절차 진행 중
 2026-10-10(예시),PG 카드 수수료(일반 등급),3.4% + 부가세 별도,(직접 적기),(직접 적기),https://www.tosspayments.com/about/fee,영세·중소 우대는 반기마다 반영

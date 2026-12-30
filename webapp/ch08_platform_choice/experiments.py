@@ -109,7 +109,7 @@ def main():
     e1 = e1_one_payment(fees)
     res = {
         "meta": {"python": platform.python_version(), "platform": f"{platform.system()} {platform.machine()}",
-                 "checked": "2026-12-29", "fees_file": F.FEES_FILE.name,
+                 "checked": "2026-12-30", "fees_file": F.FEES_FILE.name,
                  "note": "구독 가격·구독자 수·환율·맥 사용 연수는 이 장의 가정이에요. 율은 공식 문서 값이에요."},
         "e0_shares": e0_shares(),
         "e1_one_payment": e1,

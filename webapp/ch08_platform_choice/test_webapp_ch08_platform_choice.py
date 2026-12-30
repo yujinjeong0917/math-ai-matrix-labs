@@ -16,7 +16,7 @@ import webapp_ch08_select as S
 
 HERE = Path(__file__).parent
 RESULTS = json.loads((HERE / "results" / "ch08.json").read_text(encoding="utf-8"))
-SOURCES = json.loads((HERE / "data" / "sources_2026-12-29.json").read_text(encoding="utf-8"))
+SOURCES = json.loads((HERE / "data" / "sources_2026-12-30.json").read_text(encoding="utf-8"))
 FEES = F.load_fees()
 SOURCE_IDS = {f["id"] for f in SOURCES["facts"]}
 
@@ -26,7 +26,7 @@ SOURCE_IDS = {f["id"] for f in SOURCES["facts"]}
 def test_every_fact_has_url_and_date():
     for f in SOURCES["facts"]:
         assert f["url"].startswith("https://"), f["id"]
-        assert f["checked"] in ("2026-10-10", "2026-12-29"), f["id"]
+        assert f["checked"] in ("2026-10-10", "2026-12-29", "2026-12-30"), f["id"]
         assert f["claim"], f["id"]
 
 
@@ -83,10 +83,14 @@ def test_alternative_billing_pays_both_fees():
 
 # 율을 모르면 0원 수수료로 착각하지 않고 net이 None으로 남아야 한다
 def test_unverified_rate_stays_unknown_not_zero():
-    for ch in FEES["channels"]:
-        r = F.split(10000, ch["store_rate"], 0.0)
-        if ch["store_rate"] is None:
-            assert r["net"] is None and r["unverified"]
+    r = F.split(10000, None, 0.0)
+    assert r["net"] is None and r["unverified"]
+
+
+def test_new_play_billing_keeps_subscription_total():
+    """한국 새 구조의 플레이 결제 구독은 서비스 10% + 결제 5%라 합계가 전과 같은 15%다."""
+    rows = {r["id"]: r for r in F.channel_table(4900, FEES)}
+    assert rows["gp_kr_after_2026_12_31"]["net"] == rows["gp_15_tier"]["net"] == 3786
 
 
 def test_subscription_blend_is_per_subscriber_share():

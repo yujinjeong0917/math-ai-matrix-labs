@@ -4,7 +4,7 @@
 플랫폼마다 조건 하나하나에 '충족 / 미충족 / 확인 필요'와 근거(sources 파일의 id)를 붙인다.
 '미충족'이 하나도 없는 플랫폼을 '지금 낼 수 있는 후보'라고 부른다. 후보가 여럿이면 고르는 일은 사람 몫이다.
 
-규칙은 2026-10-10에 읽은 공식 문서를 옮긴 것이다(구글 플레이 한국 수수료는 2026-12-29, data/sources_2026-12-29.json).
+규칙은 2026-10-10에 읽은 공식 문서를 옮긴 것이다(구글 플레이 한국 수수료는 2026-12-30, data/sources_2026-12-30.json).
 문서가 바뀌면 규칙도 바뀌므로, 결과의 '확인 필요' 칸은 출시 직전에 다시 읽을 목록이다.
 """
 
@@ -90,12 +90,12 @@ def _android(t):
     items.append(_item("플레이 개발자 계정", OK, "한 번만 내는 등록비 25달러", ["google_reg_fee"]))
     if t.payment == "digital":
         items.append(_item("디지털 상품 결제", OK,
-                           "플레이 결제가 기본이에요. 한국 사용자에게는 대체 결제를 함께 열 수 있고, 2026-12-31부터 구독 수수료는 10%예요",
-                           ["gp_payments_policy", "gp_service_fee", "gp_alt_billing_kr", "gp_new_fee_rollout"]))
+                           "플레이 결제가 기본이에요. 한국 사용자에게는 대체 결제나 외부 웹 링크를 함께 열 수 있고, 2026-12-31부터 구독 수수료는 10%예요",
+                           ["gp_payments_policy", "gp_service_fee", "gp_alt_billing_kr", "gp_external_link", "gp_new_fee_rollout"]))
         if "KR" in t.countries:
             items.append(_item("한국 수수료 구조 변경", CHECK,
-                               "2026-12-31부터 한국에도 새 수수료 구조가 적용돼요. 구독 서비스 수수료는 10%이고, 플레이 결제에 붙는 한국 결제 수수료는 구글 문서에 아직 없어요",
-                               ["gp_new_fee_rollout"]))
+                               "2026-12-31부터 한국에도 새 수수료 구조가 적용돼요. 구독 서비스 수수료는 10%이고, 플레이 결제를 쓰면 결제 수수료 5%가 더해져요. 출시일에 맞는 율인지 확인해요",
+                               ["gp_kr_billing_fee", "gp_new_fee_rollout"]))
         if "US" in t.countries:
             items.append(_item("미국 외부 링크·대체 결제", CHECK,
                                "미국은 2026-06-30부터 새 구조이고, 외부 링크·대체 결제 프로그램도 2026-10-01부터 수수료를 내요",
